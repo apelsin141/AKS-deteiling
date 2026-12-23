@@ -378,8 +378,10 @@
         if (bar) {
           bar.style.transform = `scaleX(${Math.min(1, Math.max(0, scrollY / docH))})`;
         }
-        if (heroMedia && !reduced && scrollY < window.innerHeight * 1.2) {
+        if (heroMedia && !reduced && window.innerWidth > 760 && scrollY < window.innerHeight * 1.2) {
           heroMedia.style.transform = `translate3d(0, ${(scrollY * 0.16).toFixed(1)}px, 0)`;
+        } else if (heroMedia && window.innerWidth <= 760) {
+          heroMedia.style.transform = "";
         }
         ticking = false;
       });
