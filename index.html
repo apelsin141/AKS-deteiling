@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>АКС Детейлинг — студия детейлинга, автосвета и автостёкол в Анапе</title>
+  <meta name="description" content="Профессиональный детейлинг в Анапе: оклейка полиуретановой плёнкой, восстановительная полировка, Bi-Led свет, атермальная тонировка, химчистка и ремонт стёкол. ул. Мирная, 53.">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("aks_theme");
+        if (t === "dark" || t === "light") document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"></path>
+            <path d="M12 12l8-4.5"></path>
+            <path d="M12 12v9"></path>
+            <path d="M12 12L4 7.5"></path>
+          </svg>
+        </span>
+        <span>АКС Детейлинг <span class="brand-sub">· Анапа</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Основная навигация">
+        <a class="nav-link active" href="index.html">Главная</a>
+        <a class="nav-link" href="services.html">Услуги и цены</a>
+        <a class="nav-link" href="about.html">О студии</a>
+        <a class="nav-link" href="booking.html">Расчёт</a>
+        <a class="nav-link" href="contacts.html">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="icon-btn estimate-badge-btn" href="booking.html" aria-label="Перейти к расчёту стоимости">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="badge-count is-empty" data-cart-badge>0</span>
+        </a>
+
+        <button class="icon-btn" type="button" data-theme-toggle aria-label="Переключить тему оформления">
+          <svg class="theme-icon-light" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <svg class="theme-icon-dark" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
+
+        <button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-label="Открыть меню" aria-expanded="false">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" data-mobile-drawer>
+    <a class="mobile-nav-link active" href="index.html">Главная</a>
+    <a class="mobile-nav-link" href="services.html">Услуги и цены</a>
+    <a class="mobile-nav-link" href="about.html">О студии</a>
+    <a class="mobile-nav-link" href="booking.html">Расчёт и запись</a>
+    <a class="mobile-nav-link" href="contacts.html">Контакты</a>
+    <div class="mobile-drawer-meta">
+      <div>Анапа, ул. Мирная, 53</div>
+      <div>Ежедневно, 09:00–19:00</div>
+      <a href="tel:+79933181040" style="color:var(--text);font-weight:600;">+7 (993) 318-10-40</a>
+    </div>
+  </div>
+
+  <main>
+    <section class="hero">
+      <div class="hero-media" data-parallax>
+        <img src="img/hero.jpg" alt="Тёмный автомобиль с включёнными фарами в студии детейлинга" width="1920" height="1080">
+      </div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <div class="eyebrow">
+          <span class="eyebrow-dot"></span>
+          <span>Анапа · ул. Мирная, 53</span>
+        </div>
+        <h1>Точность в каждом блике.</h1>
+        <p class="hero-lead">Защитные плёнки, восстановительная полировка, Bi-Led оптика, атермальная тонировка и бережный уход за салоном в тёплом боксе с чистым светом.</p>
+        <div class="hero-actions">
+          <a class="btn btn-accent" href="booking.html">Рассчитать стоимость</a>
+          <a class="btn btn-ghost" href="services.html">Все услуги и цены</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-strip" aria-label="Показатели студии">
+      <div class="container stats-grid">
+        <div class="stat-item reveal">
+          <div class="stat-value">5.0</div>
+          <div class="stat-label">Яндекс Карты · 128 оценок</div>
+        </div>
+        <div class="stat-item reveal reveal-delay-1">
+          <div class="stat-value">2026</div>
+          <div class="stat-label">Награда «Хорошее место»</div>
+        </div>
+        <div class="stat-item reveal reveal-delay-2">
+          <div class="stat-value">5.0</div>
+          <div class="stat-label">Авито · 50 отзывов</div>
+        </div>
+        <div class="stat-item reveal reveal-delay-3">
+          <div class="stat-value">09–19</div>
+          <div class="stat-label">Ежедневно, без выходных</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <h2>Ключевые направления</h2>
+            <p>Добавляйте нужные позиции прямо в расчёт — список сохраняется между страницами.</p>
+          </div>
+          <a class="btn btn-secondary btn-sm" href="services.html">Открыть полный прайс</a>
+        </div>
+        <div class="cards-grid" id="top-services-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container split-feature">
+        <div class="media-frame reveal">
+          <img src="img/studio.jpg" alt="Чистый рабочий бокс детейлинг-студии с линейным освещением" width="1600" height="1067" loading="lazy">
+        </div>
+        <div class="reveal reveal-delay-1">
+          <div class="eyebrow">
+            <span class="eyebrow-dot"></span>
+            <span>Атмосфера и процесс</span>
+          </div>
+          <h2 style="margin:0 0 14px;font-size:clamp(1.85rem,3.4vw,2.7rem);letter-spacing:-0.03em;line-height:1.1;">Свет, чистота и спокойная работа без спешки.</h2>
+          <p style="margin:0;color:var(--text-secondary);">В детейлинге результат решает не громкий бренд на вывеске, а подготовка поверхности, температура в камере и аккуратность мастера. Перед стартом мы осматриваем ЛКП и оптику, фиксируем объём работ и честно называем сроки.</p>
+          <ul class="feature-list">
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>Тёплый закрытый бокс с равномерным светом для контроля риски и шагрени.</span>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>Проверенные полиуретановые и атермальные плёнки, адаптированные к южному солнцу.</span>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>Прозрачный расчёт до начала работ без скрытых доплат при выдаче автомобиля.</span>
+            </li>
+          </ul>
+          <a class="btn btn-primary" href="about.html">Подробнее о студии</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <div>
+            <h2>Соберите расчёт под свой автомобиль</h2>
+            <p>Выберите нужные услуги, укажите класс кузова и удобный день — сформируется готовая заявка с номером для звонка или отправки в MAX.</p>
+          </div>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="booking.html">Перейти к расчёту</a>
+            <a class="btn btn-secondary" href="tel:+79933181040">+7 (993) 318-10-40</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <div class="footer-title">АКС Детейлинг</div>
+          <p style="margin:0;max-width:34ch;">Студия детейлинга, автосвета и автостёкол в Анапе. Ежедневно с 09:00 до 19:00.</p>
+        </div>
+        <div>
+          <div class="footer-title">Разделы</div>
+          <ul class="footer-links">
+            <li><a href="services.html">Услуги и цены</a></li>
+            <li><a href="about.html">О студии</a></li>
+            <li><a href="booking.html">Расчёт и запись</a></li>
+            <li><a href="contacts.html">Контакты</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-title">Связь</div>
+          <ul class="footer-links">
+            <li><a href="tel:+79933181040">+7 (993) 318-10-40</a></li>
+            <li>г. Анапа, ул. Мирная, 53</li>
+            <li><a href="https://yandex.ru/maps/org/aks_deteyling/36387560015/" target="_blank" rel="noopener noreferrer">Яндекс Карты (5.0)</a></li>
+            <li><a href="https://www.avito.ru/brands/0021fa16ac2f683eed27e1092c0b5fea" target="_blank" rel="noopener noreferrer">Авито (5.0)</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>АКС Детейлинг · Анапа</span>
+        <span>Хорошее место 2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Расчёт стоимости и запись — АКС Детейлинг</title>
+  <meta name="description" content="Предварительный расчёт стоимости услуг детейлинга и формирование заявки в студию АКС Детейлинг в Анапе.">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("aks_theme");
+        if (t === "dark" || t === "light") document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"></path>
+            <path d="M12 12l8-4.5"></path>
+            <path d="M12 12v9"></path>
+            <path d="M12 12L4 7.5"></path>
+          </svg>
+        </span>
+        <span>АКС Детейлинг <span class="brand-sub">· Анапа</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Основная навигация">
+        <a class="nav-link" href="index.html">Главная</a>
+        <a class="nav-link" href="services.html">Услуги и цены</a>
+        <a class="nav-link" href="about.html">О студии</a>
+        <a class="nav-link active" href="booking.html">Расчёт</a>
+        <a class="nav-link" href="contacts.html">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="icon-btn estimate-badge-btn" href="booking.html" aria-label="Перейти к расчёту стоимости">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="badge-count is-empty" data-cart-badge>0</span>
+        </a>
+
+        <button class="icon-btn" type="button" data-theme-toggle aria-label="Переключить тему оформления">
+          <svg class="theme-icon-light" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <svg class="theme-icon-dark" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
+
+        <button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-label="Открыть меню" aria-expanded="false">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" data-mobile-drawer>
+    <a class="mobile-nav-link" href="index.html">Главная</a>
+    <a class="mobile-nav-link" href="services.html">Услуги и цены</a>
+    <a class="mobile-nav-link" href="about.html">О студии</a>
+    <a class="mobile-nav-link active" href="booking.html">Расчёт и запись</a>
+    <a class="mobile-nav-link" href="contacts.html">Контакты</a>
+    <div class="mobile-drawer-meta">
+      <div>Анапа, ул. Мирная, 53</div>
+      <div>Ежедневно, 09:00–19:00</div>
+      <a href="tel:+79933181040" style="color:var(--text);font-weight:600;">+7 (993) 318-10-40</a>
+    </div>
+  </div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="eyebrow">
+          <span class="eyebrow-dot"></span>
+          <span>Запись без предоплаты</span>
+        </div>
+        <h1>Расчёт стоимости и заявка</h1>
+        <p>Соберите список услуг, укажите автомобиль и желаемую дату — страница сформирует готовый текст заявки с номером AK-XXXX для быстрой передачи мастеру.</p>
+      </div>
+    </section>
+
+    <section class="section-tight">
+      <div class="container booking-layout">
+        <div class="panel reveal is-visible">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px;">
+            <h2 style="margin:0;">Выбранные услуги</h2>
+            <button class="btn btn-secondary btn-sm" type="button" id="clear-cart-btn">Очистить</button>
+          </div>
+          <div class="cart-list" id="booking-cart-list"></div>
+          <div class="cart-total">
+            <span class="cart-total-label">Ориентировочная сумма</span>
+            <span class="cart-total-val" id="booking-total">0 ₽</span>
+          </div>
+          <div class="note-box">
+            Класс кузова влияет на расход плёнки и время полировки. Окончательную стоимость и свободное окно мастер подтверждает после звонка или короткого осмотра на ул. Мирной, 53. Оплата на сайте не требуется.
+          </div>
+          <div class="action-row">
+            <a class="btn btn-secondary btn-sm" href="services.html">Добавить ещё услуги</a>
+            <a class="btn btn-secondary btn-sm" href="tel:+79933181040">Позвонить: +7 (993) 318-10-40</a>
+          </div>
+        </div>
+
+        <div class="panel reveal is-visible reveal-delay-1">
+          <h2>Параметры автомобиля и визита</h2>
+          <form id="booking-form">
+            <div class="form-grid">
+              <div class="field field-full">
+                <label>Класс автомобиля</label>
+                <div class="class-chips" role="group" aria-label="Класс автомобиля">
+                  <button class="class-chip active" type="button" data-class="Седан / Хэтчбек">Седан / Хэтчбек</button>
+                  <button class="class-chip" type="button" data-class="Кроссовер / Универсал">Кроссовер / Универсал</button>
+                  <button class="class-chip" type="button" data-class="Внедорожник / Минивэн">Внедорожник / Минивэн</button>
+                </div>
+              </div>
+              <div class="field">
+                <label for="field-car">Марка, модель и год</label>
+                <input id="field-car" name="car" type="text" placeholder="Например, Toyota Camry 2021">
+              </div>
+              <div class="field">
+                <label for="field-name">Ваше имя</label>
+                <input id="field-name" name="name" type="text" placeholder="Как к вам обращаться">
+              </div>
+              <div class="field">
+                <label for="field-phone">Телефон для связи</label>
+                <input id="field-phone" name="phone" type="tel" placeholder="+7 (___) ___-__-__">
+              </div>
+              <div class="field">
+                <label for="field-date">Желаемая дата</label>
+                <input id="field-date" name="date" type="date">
+              </div>
+              <div class="field">
+                <label for="field-time">Удобное время</label>
+                <select id="field-time" name="time">
+                  <option value="09:00–11:00">09:00–11:00</option>
+                  <option value="11:00–13:00">11:00–13:00</option>
+                  <option value="13:00–16:00">13:00–16:00</option>
+                  <option value="16:00–19:00">16:00–19:00</option>
+                  <option value="По согласованию">По согласованию</option>
+                </select>
+              </div>
+              <div class="field field-full">
+                <label for="field-comment">Комментарий</label>
+                <textarea id="field-comment" name="comment" placeholder="Опишите сколы, состояние ЛКП, фар или пожелания по плёнке"></textarea>
+              </div>
+            </div>
+            <div class="action-row">
+              <button class="btn btn-primary" type="submit">Сформировать заявку</button>
+              <a class="btn btn-secondary" href="tel:+79933181040">Позвонить сейчас</a>
+            </div>
+          </form>
+
+          <div id="request-preview-wrap" hidden>
+            <div class="request-preview">
+              <pre id="request-preview-text"></pre>
+            </div>
+            <div class="action-row">
+              <button class="btn btn-accent" type="button" id="max-handoff-btn">Скопировать и открыть MAX</button>
+              <button class="btn btn-secondary" type="button" id="copy-request-btn">Скопировать заявку</button>
+              <a class="btn btn-secondary" href="tel:+79933181040">Позвонить</a>
+            </div>
+            <div class="note-box">
+              При нажатии «Скопировать и открыть MAX» текст заявки попадёт в буфер обмена, а в новой вкладке откроется <strong>max.ru</strong>. Найдите студию по номеру <strong>+7 (993) 318-10-40</strong> и вставьте заявку — так мастер сразу увидит выбранные позиции и удобное время.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <div class="footer-title">АКС Детейлинг</div>
+          <p style="margin:0;max-width:34ch;">Студия детейлинга, автосвета и автостёкол в Анапе. Ежедневно с 09:00 до 19:00.</p>
+        </div>
+        <div>
+          <div class="footer-title">Разделы</div>
+          <ul class="footer-links">
+            <li><a href="services.html">Услуги и цены</a></li>
+            <li><a href="about.html">О студии</a></li>
+            <li><a href="booking.html">Расчёт и запись</a></li>
+            <li><a href="contacts.html">Контакты</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-title">Связь</div>
+          <ul class="footer-links">
+            <li><a href="tel:+79933181040">+7 (993) 318-10-40</a></li>
+            <li>г. Анапа, ул. Мирная, 53</li>
+            <li><a href="https://yandex.ru/maps/org/aks_deteyling/36387560015/" target="_blank" rel="noopener noreferrer">Яндекс Карты (5.0)</a></li>
+            <li><a href="https://www.avito.ru/brands/0021fa16ac2f683eed27e1092c0b5fea" target="_blank" rel="noopener noreferrer">Авито (5.0)</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>АКС Детейлинг · Анапа</span>
+        <span>Хорошее место 2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
